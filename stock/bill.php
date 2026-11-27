@@ -13,37 +13,7 @@ function list_bill_items()
 	global $bill_total;
 	$cnt=0;
 	
-	$sh_lab="NULL";
-	switch ($lab) {
-	    case "all":
-		$sh_lab= "ALL";
-		break;
-	    case "phy":
-		$sh_lab= "Physics";
-		break;
-	    case "bio":
-		$sh_lab= "Biology";
-		break;
-	    case "che":
-		$sh_lab= "Chemistry";
-		break;
-	    default:
-		$sh_lab="Unknown";
-	}
-	$sh_cat="NULL";
-	switch ($cat) {
-	    case "all":
-		$sh_cat= "ALL";
-		break;
-	    case "fix":
-		$sh_cat= "Permanent";
-		break;
-	    case "tmp":
-		$sh_cat= "Consumable";
-		break;
-	    default:
-		$sh_cat="Unknown";
-	}
+	
 	//echo("<h3>Lab: $sh_lab; Catgory: $sh_cat;</h3>");
 	echo("<table>
 	<tr>
@@ -81,6 +51,9 @@ function list_bill_items()
 				{
 					$uprice=$ibx['price']/$ibx['unit'];
 				}
+				if(!isset($BILL_CONF['total']))
+					$BILL_CONF['total']=0;
+				
 				$BILL_CONF['total']+=$ibx['price'];
 				if(!isset($BILL_CONF['grand_total']))
 					$BILL_CONF['grand_total']=0;
@@ -128,7 +101,7 @@ function make_bill($blx)
 
 	list_bill_items();
 	echo("</div>\n");
-	$BILL_CONF['grand_total']+=$BILL_CONF['total'];
+	//$BILL_CONF['grand_total']+=$BILL_CONF['total'];
 }
 function make()
 {

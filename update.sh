@@ -1,4 +1,17 @@
 #!/bin/bash
+
+mkdir -p "export"
+
+cd stock
+
+php bill.php > ../export/bills.html
+php stock.php > ../export/stock.html
+
+cd ..
+
+
+
+
 echo "Loading data into Git ... "
 
 
