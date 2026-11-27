@@ -19,7 +19,7 @@ code=fltr4ppr lab=bio name="Filter Paper" cat=tmp
 
 code=ind4ppr lab=bio name="Indicator Paper" cat=tmp
 
-code=speciman lab=bio name="Museium Speciman"
+code=speciman lab=bio name="Museum Speciman"
 
 code=pm4sl lab=bio name="Permanent Slides" cat=tmp
 
