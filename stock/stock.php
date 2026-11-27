@@ -40,6 +40,7 @@ function list_lab_items($lab,$cat,$sort)
 	    default:
 		$sh_cat="Unknown";
 	}
+	echo("<div class=\"z_pdiv\" >\n");
 	echo("<h3>Lab: $sh_lab; Catgory: $sh_cat;</h3>");
 	echo("<table>
 	<tr>
@@ -96,6 +97,7 @@ function list_lab_items($lab,$cat,$sort)
 		
 	}
 	echo("</table><br>\n");
+	echo("</div>\n");
 }
 
 
