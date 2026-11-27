@@ -1,0 +1,28 @@
+
+
+# Biology
+
+
+code=msl lab=bio name="P-Microslides" cat=tmp
+code=wch4gls lab=bio name="Watch Glass" cat=tmp
+
+code=cvr4gls lab=bio name="Cover Glass" cat=tmp
+
+code=glycerol lab=bio name="Glycerol" cat=tmp
+
+code=safranin lab=bio name="Safranin" cat=tmp
+
+code=aceto_carmine lab=bio name="Aceto Carmine" cat=tmp
+
+code=bkr250 lab=bio name="Beaker 250ml" cat=tmp
+code=fltr4ppr lab=bio name="Filter Paper" cat=tmp
+
+code=ind4ppr lab=bio name="Indicator Paper" cat=tmp
+
+code=speciman lab=bio name="Museium Speciman"
+
+code=pm4sl lab=bio name="Permanent Slides" cat=tmp
+
+
+code=microscope lab=bio name="Microscope"
+

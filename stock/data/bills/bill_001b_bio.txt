@@ -1,0 +1,29 @@
+
+
+# Biology
+
+head="Friends Agency" date="2026/10/29"
+
+code=msl lab=bio name="P-Microslides" cat=tmp tag="75x25mm PIC-1 1.35mm" unit=1 price=141.60
+code=wch4gls lab=bio name="Watch Glass" cat=tmp tag="75mm" unit=10 price=236
+
+code=cvr4gls lab=bio name="Cover Glass" cat=tmp tag="18mm Round" unit=1 price=53.10
+
+code=glycerol lab=bio name="Glycerol" cat=tmp tag="500ml Siscochem" unit=1 price=566.40
+
+code=safranin lab=bio name="Safranin" cat=tmp tag="0.5% W/V 125ml Himedia" unit=1 price=265.07
+
+code=aceto_carmine lab=bio name="Aceto Carmine" cat=tmp  tag="Stain Solution 125ml" unit=1 price=1377.06
+
+code=bkr250 lab=bio name="Beaker 250ml" cat=tmp tag="Low Form with Spout Borosil" unit=2 price=260.78
+
+code=fltr4ppr lab=bio name="Filter Paper" cat=tmp  tag="12.5 cm" unit=1 price=236
+
+code=ind4ppr lab=bio name="Indicator Paper" cat=tmp  tag="ph 1-14 Rankem" unit=1 price=366.98
+
+
+code=pm4sl lab=bio name="Permanent Slides" cat=tmp  tag="Common" unit=10 price=826
+
+
+code=microscope lab=bio name="Microscope"  tag="AJ-5 ISI Thermo Ajay" unit=1 price=3894
+

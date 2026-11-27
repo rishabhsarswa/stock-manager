@@ -1,0 +1,33 @@
+
+
+# Biology
+
+head="Friends Agency" date="2026/10/29"
+
+#  tag="" unit=1 price=1239
+
+
+
+# physics lab 
+
+
+code=draw4board lab=phy name="Drawing Board"  tag="12x18 inch Wooden" unit=2 price=826
+
+
+
+# biology
+
+code=cvr4gls lab=bio name="Cover Glass" cat=tmp tag="18mm Round" unit=3 price=159.30
+
+
+
+code=pm4sl lab=bio name="Permanent Slides" cat=tmp tag="Common" unit=2 price=165.20
+
+code=CuSo4 lab=bio name="Copper Sulphate" cat=tmp  tag="LR 500gm" unit=1 price=1181.47
+code=Nh4Cl lab=bio name="Ammonium Cloride" cat=tmp tag="LR 500gm" unit=1 price=439.85
+
+
+code=forceps6in lab=bio name="Forceps 6inch" cat=tmp  tag="SS Blunt" unit=1 price=944
+code=needle5in lab=bio name="Needle 5inch" cat=tmp tag="SS" unit=1 price=63
+
+

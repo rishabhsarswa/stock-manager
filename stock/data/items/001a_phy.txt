@@ -1,0 +1,54 @@
+
+
+
+# physics lab 
+
+
+
+
+
+
+code=AC2DC12V2A lab=phy name="Battery Eliminator 12V 2Amp" 
+code=amp3a lab=phy name="Ammeter 3Amp" 
+code=volt3v lab=phy name="Voltmeter 3Volt" 
+code=galv30ma lab=phy name="Galvanometer 30-0-30" 
+
+code=rh6in lab=phy name="Rheostat 6inch" 
+
+code=key1way lab=phy name="Plug Key One Way Brass" 
+code=key2way lab=phy name="Plug Key Two Way Brass" 
+
+code=mtr4brz lab=phy name="Meter Bridge" 
+
+code=ptn4mtr10wr lab=phy name="Potentiometer" 
+
+code=przm4sg lab=phy name="Prism Sheet Glass" cat=tmp
+
+code=rbx100 lab=phy name="Resistence Box 1-100ohm"
+
+code=rbx10k lab=phy name="Resistence Box 10000ohm"
+
+
+code=den4cell lab=phy name="Denial Cell"
+code=lec4cell lab=phy name="Leclanche Cell"
+
+code=dcc4wire lab=phy name="DCC Connecting Wire" cat=tmp
+code=rh4wire lab=phy name="Resistence Wire" cat=tmp
+
+
+code=pn4jn lab=phy name="P-N Junction Diode Aparatus Round Meter" 
+
+code=d lab=phy name="Diode" cat=tmp
+
+code=r lab=phy name="Resister" cat=tmp
+
+code=ds lab=phy name="LED" cat=tmp
+
+code=c lab=phy name="Capacitor" cat=tmp
+
+code=dmm lab=phy name="Multimeter Digital"
+
+code=cell4box lab=phy name="Cell Box Plastic" cat=tmp
+
+
+

@@ -1,0 +1,53 @@
+
+
+# Biology
+
+head="Friends Agency" date="2026/10/29"
+
+#  tag="" unit=1 price=1239
+
+
+
+code=AC2DC12V2A lab=phy name="Battery Eliminator 12V 2Amp"  tag="" unit=1 price=1239
+code=amp3a lab=phy name="Ammeter 3Amp"  tag="" unit=4 price=2265.60
+code=volt3v lab=phy name="Voltmeter 3Volt"  tag="" unit=4 price=2265.60
+code=galv30ma lab=phy name="Galvanometer 30-0-30"  tag="" unit=4 price=2265.60
+
+code=rh6in lab=phy name="Rheostat 6inch" tag="" unit=4 price=4012
+
+code=key1way lab=phy name="Plug Key One Way Brass" tag="" unit=5 price=1062
+code=key2way lab=phy name="Plug Key Two Way Brass" tag="" unit=5 price=1062
+
+code=mtr4brz lab=phy name="Meter Bridge" tag="" unit=2 price=3068
+
+code=ptn4mtr10wr lab=phy name="Potentiometer" tag="10 Wires" unit=2 price=2832
+
+code=przm4sg lab=phy name="Prism 50x50 Sheet Glass" cat=tmp tag="50x50mm" unit=6 price=708
+
+code=rbx100 lab=phy name="Resistence Box 1-100ohm" tag="Prince" unit=3 price=4071
+
+code=rbx10k lab=phy name="Resistence Box 10000ohm" tag="MVTEX" unit=4 price=2183
+
+
+code=den4cell lab=phy name="Denial Cell" tag="" unit=2 price=944
+code=lec4cell lab=phy name="Leclanche Cell" tag="" unit=2 price=944
+
+code=dcc4wire lab=phy name="DCC Connecting Wire" cat=tmp tag="100gm" unit=3 price=991.20
+code=rh4wire lab=phy name="Resistence Wire" cat=tmp tag="100gm Manganin" unit=3 price=991.20
+
+
+code=pn4jn lab=phy name="P-N Junction Diode Aparatus Round Meter"  tag="" unit=1 price=4130
+
+code=d lab=phy name="Diode" cat=tmp  tag="" unit=3 price=17.70
+
+code=r lab=phy name="Resister" cat=tmp tag="" unit=3 price=17.70
+
+code=ds lab=phy name="LED" cat=tmp tag="" unit=3 price=17.70
+
+code=c lab=phy name="Capacitor" cat=tmp tag="" unit=3 price=141.60
+
+code=dmm lab=phy name="Multimeter Digital" tag="" unit=1 price=330.40
+
+code=cell4box lab=phy name="Cell Box Plastic" cat=tmp tag="" unit=8 price=660.80
+
+
