@@ -16,8 +16,8 @@ code=draw4board lab=phy name="Drawing Board"
 
 # code=pm4sl lab=bio name="Permanent Slides" cat=tmp
 
-code=CuSo4 lab=bio name="Copper Sulphate" cat=tmp
-code=Nh4Cl lab=bio name="Ammonium Cloride" cat=tmp
+code=CuSo4 lab=che name="Copper Sulphate" cat=tmp
+code=Nh4Cl lab=che name="Ammonium Cloride" cat=tmp
 
 
 code=forceps6in lab=bio name="Forceps 6inch" cat=tmp
