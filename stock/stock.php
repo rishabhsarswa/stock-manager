@@ -144,13 +144,14 @@ list_lab_items("phy","all","alpha");
 list_lab_items("bio","all","alpha");
 list_lab_items("che","all","alpha");
 
-list_lab_items("phy","fix","alpha");
+
 list_lab_items("bio","fix","alpha");
+list_lab_items("phy","fix","alpha");
 
 
+list_lab_items("che","tmp","alpha");
 list_lab_items("phy","tmp","alpha");
 list_lab_items("bio","tmp","alpha");
-list_lab_items("che","tmp","alpha");
 
 //list_lab_items("bio","all","alpha");
 //list_lab_items("phy","all","alpha");
