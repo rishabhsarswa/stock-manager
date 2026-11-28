@@ -1,8 +1,11 @@
 
-
 # Biology
 
-head="Friends Agency" date="2026/10/29"
+head="Friends Agency P5" date="2026/10/29"
+
+#  tag="" unit=1 price=1239
+
+
 
 code=msl lab=bio name="P-Microslides" cat=tmp tag="75x25mm PIC-1 1.35mm" unit=1 price=141.60
 code=wch4gls lab=bio name="Watch Glass" cat=tmp tag="75mm" unit=10 price=236
@@ -26,4 +29,18 @@ code=pm4sl lab=bio name="Permanent Slides" cat=tmp  tag="Common" unit=10 price=8
 
 
 code=microscope lab=bio name="Microscope"  tag="AJ-5 ISI Thermo Ajay" unit=1 price=3894
+
+
+
+
+
+
+code=forceps6in lab=bio name="Forceps 6inch" cat=tmp  tag="SS Blunt" unit=1 price=944
+code=needle5in lab=bio name="Needle 5inch" cat=tmp tag="SS" unit=1 price=63
+
+
+
+
+# physics
+
 

@@ -1,0 +1,19 @@
+# Physics
+
+head="Friends Agency P1" date="2026/10/29"
+
+#  tag="" unit=1 price=1239
+
+
+
+code=AC2DC12V2A lab=phy name="Battery Eliminator 12V 2Amp"  tag="" unit=1 price=1239
+code=amp3a lab=phy name="Ammeter 3Amp"  tag="" unit=4 price=2265.60
+code=volt3v lab=phy name="Voltmeter 3Volt"  tag="" unit=4 price=2265.60
+code=galv30ma lab=phy name="Galvanometer 30-0-30"  tag="" unit=4 price=2265.60
+
+
+
+code=den4cell lab=phy name="Denial Cell" tag="" unit=2 price=944
+code=lec4cell lab=phy name="Leclanche Cell" tag="" unit=2 price=944
+
+

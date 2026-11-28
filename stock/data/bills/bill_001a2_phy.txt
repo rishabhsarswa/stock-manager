@@ -1,0 +1,17 @@
+
+# Physics
+
+head="Friends Agency P2" date="2026/10/29"
+
+#  tag="" unit=1 price=1239
+
+
+
+code=rh6in lab=phy name="Rheostat 6inch" tag="" unit=4 price=4012
+
+code=key1way lab=phy name="Plug Key One Way Brass" tag="" unit=5 price=1062
+code=key2way lab=phy name="Plug Key Two Way Brass" tag="" unit=5 price=1062
+
+code=mtr4brz lab=phy name="Meter Bridge" tag="" unit=2 price=3068
+
+

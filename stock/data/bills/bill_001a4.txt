@@ -1,10 +1,23 @@
 
+# Physics
 
-# Biology
-
-head="Friends Agency" date="2026/11/26"
+head="Friends Agency P4" date="2026/10/29"
 
 #  tag="" unit=1 price=1239
+
+
+
+code=dcc4wire lab=phy name="DCC Connecting Wire" cat=tmp tag="100gm" unit=3 price=991.20
+code=rh4wire lab=phy name="Resistence Wire" cat=tmp tag="100gm Manganin" unit=3 price=991.20
+
+
+code=pn4jn lab=phy name="P-N Junction Diode Aparatus Round Meter"  tag="" unit=1 price=4130
+
+
+code=dmm lab=phy name="Multimeter Digital" tag="" unit=1 price=330.40
+
+code=cell4box lab=phy name="Cell Box Plastic" cat=tmp tag="" unit=8 price=660.80
+
 
 
 
@@ -25,9 +38,5 @@ code=pm4sl lab=bio name="Permanent Slides" cat=tmp tag="Common" unit=2 price=165
 
 code=CuSo4 lab=bio name="Copper Sulphate" cat=tmp  tag="LR 500gm" unit=1 price=1181.47
 code=Nh4Cl lab=bio name="Ammonium Cloride" cat=tmp tag="LR 500gm" unit=1 price=439.85
-
-
-code=forceps6in lab=bio name="Forceps 6inch" cat=tmp  tag="SS Blunt" unit=1 price=944
-code=needle5in lab=bio name="Needle 5inch" cat=tmp tag="SS" unit=1 price=63
 
 

@@ -1,0 +1,27 @@
+
+
+# Physics
+
+head="Friends Agency P3" date="2026/10/29"
+
+#  tag="" unit=1 price=1239
+
+
+code=ptn4mtr10wr lab=phy name="Potentiometer" tag="10 Wires" unit=2 price=2832
+
+code=przm4sg lab=phy name="Prism 50x50 Sheet Glass" cat=tmp tag="50x50mm" unit=6 price=708
+
+code=rbx100 lab=phy name="Resistence Box 1-100ohm" tag="Prince" unit=3 price=4071
+
+code=rbx10k lab=phy name="Resistence Box 10000ohm" tag="MVTEX" unit=4 price=2183
+
+
+code=d lab=phy name="Diode" cat=tmp  tag="" unit=3 price=17.70
+
+code=r lab=phy name="Resister" cat=tmp tag="" unit=3 price=17.70
+
+code=ds lab=phy name="LED" cat=tmp tag="" unit=3 price=17.70
+
+code=c lab=phy name="Capacitor" cat=tmp tag="" unit=3 price=141.60
+
+
