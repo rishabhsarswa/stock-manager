@@ -29,8 +29,8 @@ code=rbx100 lab=phy name="Resistence Box 1-100ohm"
 code=rbx10k lab=phy name="Resistence Box 10000ohm"
 
 
-code=den4cell lab=phy name="Denial Cell"
-code=lec4cell lab=phy name="Leclanche Cell"
+code=den4cell lab=phy name="Denial Cell" cat=tmp
+code=lec4cell lab=phy name="Leclanche Cell" cat=tmp
 
 code=dcc4wire lab=phy name="DCC Connecting Wire" cat=tmp
 code=rh4wire lab=phy name="Resistence Wire" cat=tmp
