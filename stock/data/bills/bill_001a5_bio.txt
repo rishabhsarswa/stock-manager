@@ -35,8 +35,8 @@ code=microscope lab=bio name="Microscope"  tag="AJ-5 ISI Thermo Ajay" unit=1 pri
 
 
 
-code=forceps6in lab=bio name="Forceps 6inch" cat=tmp  tag="SS Blunt" unit=1 price=944
-code=needle5in lab=bio name="Needle 5inch" cat=tmp tag="SS" unit=1 price=63
+code=forceps6in lab=bio name="Forceps 6inch" cat=tmp  tag="SS Blunt" unit=4 price=944
+code=needle5in lab=bio name="Needle 5inch" cat=tmp tag="SS" unit=4 price=63
 
 
 

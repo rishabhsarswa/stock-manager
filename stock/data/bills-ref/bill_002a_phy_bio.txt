@@ -27,7 +27,7 @@ code=CuSo4 lab=bio name="Copper Sulphate" cat=tmp  tag="LR 500gm" unit=1 price=1
 code=Nh4Cl lab=bio name="Ammonium Cloride" cat=tmp tag="LR 500gm" unit=1 price=439.85
 
 
-code=forceps6in lab=bio name="Forceps 6inch" cat=tmp  tag="SS Blunt" unit=1 price=944
-code=needle5in lab=bio name="Needle 5inch" cat=tmp tag="SS" unit=1 price=63
+code=forceps6in lab=bio name="Forceps 6inch" cat=tmp  tag="SS Blunt" unit=4 price=944
+code=needle5in lab=bio name="Needle 5inch" cat=tmp tag="SS" unit=4 price=63
 
 
